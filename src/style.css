@@ -112,7 +112,7 @@ p {
 
 .split-img {
   flex: 0 0 40%;        /* fixed 40% width, won't grow or shrink */
-  max-width: 320px;
+  max-width: 260px;
   height: auto;
   border-radius: 8px;
 }
@@ -125,11 +125,6 @@ p {
 @media (max-width: 640px) {
   .split {
     flex-direction: column;
-  }
-  .split-img {
-    flex: none;
-    width: 100%;
-    max-width: none;
   }
 }
 

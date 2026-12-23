@@ -121,6 +121,7 @@ export const SITE = {
         { name: "Portal" },
         { name: "The Witcher 3" },
         { name: "The Elder Scrolls V: Skyrim" },
+        { name: "Silent Hill 2" },
       ],
     },
     {
